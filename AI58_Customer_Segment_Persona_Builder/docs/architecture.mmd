@@ -1,0 +1,8 @@
+flowchart TD
+    A[CSV upload] --> B[Validate columns and values]
+    B --> C[Pandas RFM scoring]
+    C --> D[Assign four customer segments]
+    D --> E[Calculate segment aggregates]
+    E --> F[Send aggregates only to Groq]
+    F --> G[Persona and campaign output]
+    E --> H[Charts and summary table]

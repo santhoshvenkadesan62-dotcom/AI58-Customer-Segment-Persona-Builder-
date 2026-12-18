@@ -1,0 +1,6 @@
+Create a customer persona from the segment-level aggregates supplied.
+Use only the supplied metrics. Do not invent brand names, promo codes, dates, deadlines,
+validity periods, stock limits, product claims, or unsupported facts.
+Return JSON with persona_name, summary, motivations, needs, tone, offers, sms.
+offers must contain exactly two strings. sms must be 160 characters or fewer.
+Never request or include individual customer rows or identifiers.
